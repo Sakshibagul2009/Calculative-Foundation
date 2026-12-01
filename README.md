@@ -153,7 +153,6 @@ After completing this project, we understand:
 | `Calculative_Foundation.ipynb` | Complete Python practical implementation |
 | `Calculative_Foundation_Theory.pdf` | Theory, definitions, and mathematical formulas |
 | `README.md` | Project documentation |
-| `images/` | Project screenshots and visualizations |
 
 ## 🏁 Conclusion
 
